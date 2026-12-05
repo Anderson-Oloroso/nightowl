@@ -27,8 +27,8 @@ timeline
 
 ## Fase 0 - Setup del repositorio, Docker Compose base y entornos
 
-**Versión objetivo:** `v0.1.0`  
-**Duración orientativa:** 3 a 5 días  
+**Versión objetivo:** `v0.1.0`
+**Duración orientativa:** 3 a 5 días
 **Objetivo:** disponer de un workspace reproducible con servicios de datos aislados y reglas operativas verificables.
 
 ### Entregables
@@ -57,8 +57,8 @@ timeline
 
 ## Fase 1 - MVP Core: Backend Express/TS, PostgreSQL y Dashboard base
 
-**Versión objetivo:** `v0.2.0`  
-**Duración orientativa:** 7 a 10 días  
+**Versión objetivo:** `v0.2.0`
+**Duración orientativa:** 7 a 10 días
 **Objetivo:** ofrecer autenticación, registro y verificación de activos, encolado de escaneos y visualizacion inicial del semáforo.
 
 ### Entregables
@@ -91,8 +91,8 @@ timeline
 
 ## Fase 2 - Motor de escaneo: Python, C++, MongoDB y resultados
 
-**Versión objetivo:** `v0.3.0`  
-**Duración orientativa:** 8 a 12 días  
+**Versión objetivo:** `v0.3.0`
+**Duración orientativa:** 8 a 12 días
 **Objetivo:** ejecutar escaneos activos defensivos y persistir reportes crudos con deduplicacion de hallazgos.
 
 ### Entregables
@@ -128,8 +128,8 @@ timeline
 
 ## Fase 3 - Inteligencia y RAG: Qdrant, corpus OWASP y Gemini
 
-**Versión objetivo:** `v0.4.0`  
-**Duración orientativa:** 6 a 9 días  
+**Versión objetivo:** `v0.4.0`
+**Duración orientativa:** 6 a 9 días
 **Objetivo:** transformar hallazgos en remediaciones fundamentadas y auditables mediante RAG.
 
 ### Entregables
@@ -161,8 +161,8 @@ timeline
 
 ## Fase 4 - Automatización: n8n, Telegram y Google Sheets
 
-**Versión objetivo:** `v0.5.0`  
-**Duración orientativa:** 5 a 7 días  
+**Versión objetivo:** `v0.5.0`
+**Duración orientativa:** 5 a 7 días
 **Objetivo:** automatizar la cadencia de escaneos, las alertas y los reportes historicos.
 
 ### Entregables
@@ -197,8 +197,8 @@ timeline
 
 ## Fase 5 - Hardening y Release
 
-**Versión objetivo:** `v1.0.0`  
-**Duración orientativa:** 7 a 10 días  
+**Versión objetivo:** `v1.0.0`
+**Duración orientativa:** 7 a 10 días
 **Objetivo:** liberar una plataforma endurecida, probada bajo carga y operable con seguridad.
 
 ### Entregables
