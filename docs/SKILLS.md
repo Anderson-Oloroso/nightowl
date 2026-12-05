@@ -150,7 +150,7 @@ Plantilla mínima: **Tarea(s)** · **Qué cambia** · **Contratos/documentos act
 
 ---
 
-## 5. Prompt Engineering para Gemini
+## 5. Ingeniería de prompts para Gemini
 
 ### 5.1 Reglas
 

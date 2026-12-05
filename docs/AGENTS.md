@@ -129,12 +129,12 @@ sequenceDiagram
     Q-->>A: CI verde, contrato cerrado
 ```
 
-### 3.3 Traspasos (*handoffs*)
+### 3.3 Traspasos
 
 Cada traspaso entre agentes se documenta en la descripción del PR con:
 
 ```markdown
-### Handoff
+### Traspaso
 - **De / Para:** Data-RAG-Agent → Backend-Agent
 - **Tarea origen / destino:** DB-13 → BE-16
 - **Contrato entregado:** core.fn_register_finding(...) RETURNS TABLE(finding_id uuid, outcome text)

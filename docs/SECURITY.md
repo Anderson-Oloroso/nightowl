@@ -44,7 +44,7 @@
 | **API5 — BFLA** | `viewer` invoca `PATCH /rules/:code` o `/reports/monthly` | Middleware `requireRole()` declarativo por ruta; matriz §4.2 probada en Bruno |
 | **API6 — Acceso sin restricción a flujos de negocio sensibles** | Automatizar registro masivo de activos para escanear terceros | Verificación de propiedad obligatoria (RN-01), máx. 50 activos por analista, intervalo mínimo 15 min (RN-04) |
 | **API7 — SSRF** | Registrar `http://169.254.169.254/`, `http://nightowl-postgres:5432`, dominios con DNS rebinding o redirecciones a IPs internas | Controles completos en §5; el scanner no está en `backend_net` |
-| **API8 — Security Misconfiguration** | NightOwl sin cabeceras, CORS abierto, puertos publicados | `helmet` con CSP estricta, CORS a `CORS_ORIGIN` exacto, puertos solo en `127.0.0.1`, errores sin stack trace en producción |
+| **API8 — Configuración incorrecta de seguridad** | NightOwl sin cabeceras, CORS abierto, puertos publicados | `helmet` con CSP estricta, CORS a `CORS_ORIGIN` exacto, puertos solo en `127.0.0.1`, errores sin traza de pila en producción |
 | **API9 — Gestión inadecuada de inventario** | Endpoints internos expuestos, versiones antiguas activas | Prefijos `/api/v1` y `/internal/v1` en listeners separados; inventario de rutas en `ARCHITECTURE.md` §5; colección Bruno como inventario verificable |
 | **API10 — Consumo inseguro de APIs** | Respuestas maliciosas de activos, de Gemini o de Telegram | Validación `pydantic`/`zod` de toda respuesta externa, tamaño máximo, *prompt injection* tratado en §8 |
 
@@ -252,7 +252,7 @@ Adicionales: imágenes fijadas por tag exacto (sin `latest`); `owlprobe` con per
 
 ---
 
-## 12. Checklist de seguridad previa a release
+## 12. Checklist de seguridad previa a la publicación
 
 - [ ] Suite SSRF (`QA-07`) en verde: IP literal, decimal/octal/hex (`2130706433`, `0x7f000001`), IPv6 mapeada, `localhost`, nombres de servicios Docker, redirección a `169.254.169.254`, DNS rebinding con TTL 0, dominio con registros A mixtos público/privado.
 - [ ] Pruebas Bruno de BOLA/BFLA (`QA-02`, `QA-03`) en verde para cada rol.
