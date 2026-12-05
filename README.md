@@ -1,44 +1,48 @@
 # NightOwl
 
-NightOwl is a defensive API audit and monitoring platform (Mini-SOC). It verifies asset ownership, performs HTTP, TLS, latency, data-leak and exposed-port checks, stores findings, and produces grounded remediation recommendations.
+NightOwl es una plataforma defensiva de auditoría y monitoreo de APIs (Mini-SOC). Verifica la propiedad de los activos, realiza comprobaciones HTTP, TLS, latencia, filtraciones de datos y puertos expuestos, almacena los hallazgos y genera recomendaciones de remediación fundamentadas.
 
-## Architecture
+## Arquitectura
 
-NightOwl uses a hybrid modular monorepo:
+NightOwl utiliza un monorepo modular híbrido:
 
-- `nightowl-api`: Node.js, Express and strict TypeScript
-- `nightowl-scanner`: Python, FastAPI and C++ `owlprobe`
-- PostgreSQL for transactional state and business invariants
-- MongoDB for raw scan reports and AI generation audit records
-- Qdrant for OWASP and remediation knowledge retrieval
-- n8n for scheduling, Telegram alerts and Google Sheets reporting
-- An HTML, Tailwind CSS and vanilla JavaScript dashboard
+- `nightowl-api`: Node.js, Express y TypeScript estricto
+- `nightowl-scanner`: Python, FastAPI y C++ `owlprobe`
+- PostgreSQL para el estado transaccional y las invariantes de negocio
+- MongoDB para los reportes crudos de escaneo y el registro de generación con IA
+- Qdrant para la recuperación de conocimiento OWASP y remediaciones
+- n8n para la programación, las alertas de Telegram y los reportes de Google Sheets
+- Dashboard en HTML, Tailwind CSS y JavaScript estándar
 
-## Documentation
+## Documentación
 
-- [Master context](docs/IA_CONTENT.md)
-- [Architecture](docs/ARCHITECTURE.md)
-- [Technology stack](docs/STACK_TECH.md)
-- [Security controls](docs/SECURITY.md)
-- [Architecture decisions](docs/DECISIONS.md)
-- [Technical backlog](docs/TASK.md)
-- [AI agents](docs/AGENTS.md)
-- [Engineering skills and standards](docs/SKILLS.md)
-- [Implementation roadmap](docs/ROADMAP.md)
+- [Contexto maestro](docs/IA_CONTENT.md)
+- [Arquitectura](docs/ARCHITECTURE.md)
+- [Stack tecnológico](docs/STACK_TECH.md)
+- [Controles de seguridad](docs/SECURITY.md)
+- [Decisiones de arquitectura](docs/DECISIONS.md)
+- [Backlog técnico](docs/TASK.md)
+- [Agentes de IA](docs/AGENTS.md)
+- [Habilidades y estándares de ingeniería](docs/SKILLS.md)
+- [Roadmap de implementación](docs/ROADMAP.md)
 
-The complete setup and execution plan is maintained under [docs/](docs/). Start with the master context and then follow the recommended reading order in [docs/IA_CONTENT.md](docs/IA_CONTENT.md).
+El plan completo de configuración y ejecución se mantiene en [docs/](docs/). Comienza con el contexto maestro y continúa con el orden de lectura recomendado en [docs/IA_CONTENT.md](docs/IA_CONTENT.md).
 
-## Core Network Names
+## Nombres centrales de red
 
-| Service | Internal port | Host publication |
+| Servicio | Puerto interno | Publicación en el host |
 |---|---:|---|
-| `nightowl-api` | 3000 public / 3001 internal | `127.0.0.1:3000` |
-| `nightowl-scanner` | 8000 | Not published |
-| `nightowl-postgres` | 5432 | Development profile only |
-| `nightowl-mongo` | 27017 | Development profile only |
-| `nightowl-qdrant` | 6333 | Development profile only |
+| `nightowl-api` | 3000 público / 3001 interno | `127.0.0.1:3000` |
+| `nightowl-scanner` | 8000 | No publicado |
+| `nightowl-postgres` | 5432 | Solo perfil de desarrollo |
+| `nightowl-mongo` | 27017 | Solo perfil de desarrollo |
+| `nightowl-qdrant` | 6333 | Solo perfil de desarrollo |
 | `nightowl-n8n` | 5678 | `127.0.0.1:5678` |
 
-## Development Status
+## Estado del desarrollo
 
-This repository contains the implementation-ready architectural documentation and technical backlog. Application production code is defined incrementally by the roadmap and task checklist.
+Este repositorio contiene la documentación arquitectónica lista para implementar y el backlog técnico. El código de producción de la aplicación se implementará de forma incremental según el roadmap y la lista de tareas.
+
+## Licencia
+
+Este proyecto se distribuye bajo la [Licencia MIT](LICENSE).
