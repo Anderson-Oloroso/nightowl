@@ -9,7 +9,7 @@
 
 ## 1. Infraestructura (`INF`)
 
-- [ ] **INF-01** · Inicializar el monorepo con la estructura de `ARCHITECTURE.md` §4, `.gitignore` (incluye `.env`, `secrets/`, `dist/`, `*.pem`), `.editorconfig`, `LICENSE` y `README.md` esqueleto — ✔ `git status` limpio y árbol coincide con §4 · F0 · OPS
+- [x] **INF-01** · Inicializar el monorepo con la estructura de `ARCHITECTURE.md` §4, `.gitignore` (incluye `.env`, `secrets/`, `dist/`, `*.pem`), `.editorconfig`, `LICENSE` y `README.md` esqueleto — ✔ `git status` limpio y árbol coincide con §4 · F0 · OPS
 - [ ] **INF-02** · Crear `.env.example` con **todas** las variables de `STACK_TECH.md` §5 y valores secretos vacíos — ✔ script `scripts/check-env.mjs` confirma que no falta ninguna variable usada en código · F0 · OPS
 - [ ] **INF-03** · `docker-compose.yml` base con `nightowl-postgres`, `nightowl-mongo`, `nightowl-qdrant`, las cuatro redes y volúmenes — ✔ `docker compose up -d` deja los tres servicios `healthy` · F0 · OPS
 - [ ] **INF-04** · Healthchecks de los servicios de datos según `STACK_TECH.md` §3 — ✔ `docker compose ps` muestra `healthy` en ≤ 60 s · F0 · OPS
