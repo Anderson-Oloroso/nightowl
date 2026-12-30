@@ -146,11 +146,12 @@ nightowl/
 │   ├── playbooks/                       # HDR-001.md, TLS-001.md, … (uno por rule_code)
 │   └── incidents/                       # Exportación de incidentes resueltos (generados)
 ├── workflows/n8n/                       # wf-01…wf-04 exportados SIN credenciales
-├── bruno/nightowl/                      # Colección Bruno (auth, assets, scans, findings, internal, ai)
+├── bruno/nightowl/                      # Colección Bruno (environments, auth, assets, rules, dashboard, scans, findings, internal, intelligence, automation)
 ├── insomnia/nightowl.json               # Exportación equivalente de Insomnia
 └── scripts/
     ├── load/                            # Pruebas de carga con node:test + fetch
-    └── backup/                          # pg_dump / mongodump
+    ├── backup/                          # pg_dump / mongodump
+    └── host-firewall/                   # Reglas DOCKER-USER anti-SSRF (INF-11)
 ```
 
 ---
