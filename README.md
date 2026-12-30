@@ -1,6 +1,27 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/nightowl-logo-horizontal-night.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/nightowl-logo-horizontal-day.png">
+    <img alt="NightOwl" src="assets/nightowl-logo-horizontal-night.png" width="420">
+  </picture>
+</p>
+
 # NightOwl
 
 NightOwl es una plataforma defensiva de auditoría y monitoreo de APIs (Mini-SOC). Verifica la propiedad de los activos, realiza comprobaciones HTTP, TLS, latencia, filtraciones de datos y puertos expuestos, almacena los hallazgos y genera recomendaciones de remediación fundamentadas.
+
+## Identidad visual y paleta de colores
+
+NightOwl utiliza la paleta oficial **Obsidian Amethyst** (púrpura ejecutivo maduro, sin tonos azules ni dorados para evitar colisión con los estados del semáforo).
+
+| Rol | Modo Noche (`dark`) | Modo Día (`light`) |
+|---|---|---|
+| Fondo base | `#0E0918` (Obsidian Purple) | `#FAF9FC` (Alabaster Violet) |
+| Superficie / tarjeta | `#171126` | `#FFFFFF` |
+| Tinta primaria (`Night`) | `#F8F7FC` | `#1C1030` (Sovereign Plum) |
+| Acento de marca (`Owl`) | `#A855F7` (Luminous Amethyst) | `#7C3AED` (Royal Violet) |
+
+Los recursos de marca viven en [assets/](assets/) (`favicon.ico` multi-resolución y 4 lockups PNG día/noche en horizontal y vertical). El mapa completo de tokens y colores semánticos del semáforo está en [docs/STACK_TECH.md](docs/STACK_TECH.md) §2.9.
 
 ## Arquitectura
 
