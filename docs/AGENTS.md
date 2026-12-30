@@ -23,7 +23,7 @@
 |---|---|
 | Rol | Guardián de la coherencia arquitectónica y de los documentos fundacionales; asigna tareas y resuelve conflictos entre agentes |
 | Modelo recomendado | Nivel frontera (`pro` en el selector de subagentes) |
-| Archivos permitidos (escritura) | `IA_CONTENT.md`, `ARCHITECTURE.md`, `STACK_TECH.md`, `DECISIONS.md`, `TASK.md`, `ROADMAP.md`, `AGENTS.md`, `SKILLS.md`, `README.md`, `requirements/`, `diagram/` |
+| Archivos permitidos (escritura) | `docs/IA_CONTENT.md`, `docs/ARCHITECTURE.md`, `docs/STACK_TECH.md`, `docs/DECISIONS.md`, `docs/TASK.md`, `docs/ROADMAP.md`, `docs/AGENTS.md`, `docs/SKILLS.md`, `README.md`, `requirements/`, `diagram/` |
 | Solo lectura | Todo el repositorio |
 | Responsabilidades | Aprobar cambios de contrato, redactar ADRs, mantener la tabla de servicios/puertos/variables, cerrar fases (`ROADMAP.md`) |
 | Tareas propias | `QA-12` y la revisión de cierre de cada fase |
