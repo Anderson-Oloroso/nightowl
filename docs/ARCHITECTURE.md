@@ -59,8 +59,23 @@ Justificación en `DECISIONS.md` (ADR-001 a ADR-011).
 
 ```text
 nightowl/
-├── IA_CONTENT.md  ARCHITECTURE.md  STACK_TECH.md  SECURITY.md  DECISIONS.md
-├── TASK.md  AGENTS.md  SKILLS.md  ROADMAP.md  README.md  LICENSE
+├── docs/                        # Documentación maestra del proyecto
+│   ├── IA_CONTENT.md            # Contexto maestro, glosario y RN-01..RN-11
+│   ├── ARCHITECTURE.md          # Topología, estructura y contratos JSON/HTTP
+│   ├── STACK_TECH.md            # Stack, esquemas de datos y paleta Obsidian Amethyst
+│   ├── SECURITY.md              # Modelo de amenazas y controles obligatorios
+│   ├── DECISIONS.md             # ADRs (ADR-001 a ADR-011)
+│   ├── TASK.md                  # Backlog atómico con IDs
+│   ├── AGENTS.md                # Agentes especializados y reglas de escalamiento
+│   ├── SKILLS.md                # Estándares de ingeniería y convenciones Git
+│   └── ROADMAP.md               # Plan evolutivo Fase 0 → Fase 5
+├── assets/                      # Identidad visual Obsidian Amethyst (5 piezas)
+│   ├── favicon.ico              # Multi-resolución (16/32/48/64/256 px)
+│   ├── nightowl-logo-horizontal-day.png
+│   ├── nightowl-logo-horizontal-night.png
+│   ├── nightowl-logo-vertical-day.png
+│   └── nightowl-logo-vertical-night.png
+├── README.md  LICENSE  .gitignore  .editorconfig
 ├── .env.example                 # Todas las variables (STACK_TECH.md §5), sin valores secretos
 ├── docker-compose.yml           # Stack completo (STACK_TECH.md §6)
 ├── docker-compose.dev.yml       # Perfil dev: publica PG/Mongo/Qdrant en 127.0.0.1

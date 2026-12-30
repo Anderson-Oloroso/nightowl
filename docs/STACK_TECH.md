@@ -86,6 +86,24 @@ Persiste en PostgreSQL (base `n8n`, usuario `n8n_user`). Credenciales cifradas c
 
 ### 2.9 Frontend
 - Páginas: `login.html`, `index.html` (dashboard), `assets.html`, `findings.html`, `scan.html`.
+- Recursos de marca (`assets/`): `favicon.ico` (multi-resolución: `16`, `32`, `48`, `64` y `256` px) y 4 lockups PNG (`nightowl-logo-horizontal-day.png`, `nightowl-logo-horizontal-night.png`, `nightowl-logo-vertical-day.png`, `nightowl-logo-vertical-night.png`).
+- **Paleta oficial — Obsidian Amethyst** (sin tonos azules ni dorados en la marca para evitar colisión con el estado `degraded`):
+
+| Token | Modo Noche (`dark`) | Modo Día (`light`) | Uso |
+|---|---|---|---|
+| `--bg-base` | `#0E0918` (Obsidian Purple) | `#FAF9FC` (Alabaster Violet) | Lienzo principal y fondo del logo |
+| `--bg-surface` | `#171126` | `#FFFFFF` | Paneles, tarjetas y modales |
+| `--bg-elevated` | `#221938` | `#F3EFFA` | Hover y cabeceras de tabla |
+| `--border-subtle` | `#2E224A` | `#E4DFF0` | Divisores y contornos |
+| `--text-primary` | `#F8F7FC` | `#1C1030` (Sovereign Plum) | Texto principal, contorno del búho y `"Night"` |
+| `--text-muted` | `#A79BBF` | `#5B4E75` | Metadatos y subtítulos |
+| `--brand-accent` | `#A855F7` (Luminous Amethyst) | `#7C3AED` (Royal Violet) | Antifaz/pico del búho, `"Owl"`, CTAs y foco |
+| `--brand-soft` | `#C084FC` | `#6D28D9` | Hover de marca y enlaces |
+| `--status-healthy` | `#10B981` | `#059669` | Estado saludable (`healthy`, WCAG AA+) |
+| `--status-degraded` | `#F59E0B` | `#D97706` | Advertencia / degradado (`degraded`) |
+| `--status-critical` | `#EF4444` | `#DC2626` | Crítico / alerta (`critical`) |
+| `--status-unknown` | `#64748B` | `#475569` | Sin escaneo previo (`unknown`) |
+
 - Semáforo: verde `healthy`, amarillo `degraded`, rojo `critical`, gris `unknown`, siempre con texto además del color (accesibilidad).
 - Gráficas: barras por severidad, línea de hallazgos abiertos 30 días, línea de latencia p95 por activo — SVG generado en `js/charts.js`.
 

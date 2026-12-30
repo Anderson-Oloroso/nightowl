@@ -82,7 +82,7 @@ export class AppError extends Error {
 
 - HTML semántico (`header`, `nav`, `main`, `section`, `table` con `caption`), un `h1` por página.
 - JS en módulos (`type="module"`), sin globales, sin `innerHTML` con datos, sin estilos/scripts inline.
-- Tailwind: tokens en `@theme` de `input.css`; modo oscuro por clase `dark` en `<html>` persistida en `localStorage`.
+- Tailwind: tokens de la paleta oficial **Obsidian Amethyst** (`STACK_TECH.md` §2.9) definidos en `@theme` de `input.css`; modo oscuro por clase `dark` en `<html>` persistida en `localStorage`; logotipos y favicon tomados de `assets/` (nunca reemplazar los estados del semáforo con el púrpura de marca).
 
 ---
 
